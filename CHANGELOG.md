@@ -3,6 +3,14 @@
 Note: this changelog only details lexical changes applied to the main editor.
 To find out what's new in a given lexical version see [Lexical's own changelog](https://github.com/facebook/lexical/blob/main/CHANGELOG.md). 
 
+# v0.22.0 (2026-09-22)
+- Update lexical to v0.54.0
+- Keep the link URL input's selection when a drag leaves it.
+- Bug Fix: Target clicked one-character links.
+- Add QuoteContainerNode.
+- Chore: Rewrite three polynomially backtracking regexes.
+- Bug Fix: A collapsible container's toggle event no longer throws after the container is removed.
+
 # v0.21.0 (2026-09-22)
 - Update lexical to v0.53.0
 - Fix the blank ‘Vertical Align’ menu item in Table Actions menu when width is < 1100.

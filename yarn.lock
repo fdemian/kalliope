@@ -88,14 +88,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@atlaskit/pragmatic-drag-and-drop@npm:^4.0.0":
-  version: 4.0.0
-  resolution: "@atlaskit/pragmatic-drag-and-drop@npm:4.0.0"
+"@atlaskit/pragmatic-drag-and-drop@npm:^4.0.2":
+  version: 4.0.2
+  resolution: "@atlaskit/pragmatic-drag-and-drop@npm:4.0.2"
   dependencies:
     "@babel/runtime": ^7.0.0
     bind-event-listener: ^3.0.0
     raf-schd: ^4.0.3
-  checksum: 10641483d40d9ffe0a83b23292b64a13480d7d5f584f05074d3720e680d186e7150123f69914fb1de6f5ee552bcd0ee906f434725940185878d7d7edcebe6223
+  checksum: b7377384d1e35ac6f53a6db7c116bde7be5db9c94b3e2f2e8078b951012fda7a6b5ed24d7555f8496e50907b371a0c12c1cda3539e398b943bce6f54dab938b3
   languageName: node
   linkType: hard
 
@@ -599,34 +599,6 @@ __metadata:
   version: 11.0.3
   resolution: "@chevrotain/utils@npm:11.0.3"
   checksum: 099f0aa65ff82a7d49ffefd7a90182efcc1518b89b88d516d2125ca730eaa38d61e36ee40fad6c21f7896b6e8393b1e6810b6a69122fabff283f0522ee49eaa5
-  languageName: node
-  linkType: hard
-
-"@emnapi/core@npm:2.0.0-beta.2":
-  version: 2.0.0-beta.2
-  resolution: "@emnapi/core@npm:2.0.0-beta.2"
-  dependencies:
-    "@emnapi/wasi-threads": 2.2.0
-    tslib: ^2.4.0
-  checksum: 2ca99b26fe05704c91f46c04d24ce1a7f6028fe5be846993be8e1dcf5b0ac5916ae328bc3b2887fa0d8284519fd31ed477deb64fc2932deb09e53883dc3c0d68
-  languageName: node
-  linkType: hard
-
-"@emnapi/runtime@npm:2.0.0-beta.2":
-  version: 2.0.0-beta.2
-  resolution: "@emnapi/runtime@npm:2.0.0-beta.2"
-  dependencies:
-    tslib: ^2.4.0
-  checksum: a8d4df3adb2aff090e0faaa05b3752b27fafda76a592adb556d956894a22cb8b2d6308960f961d16160048db26a6e5a839e3202d2d7496815255862518f73d04
-  languageName: node
-  linkType: hard
-
-"@emnapi/wasi-threads@npm:2.2.0":
-  version: 2.2.0
-  resolution: "@emnapi/wasi-threads@npm:2.2.0"
-  dependencies:
-    tslib: ^2.4.0
-  checksum: 5cbbd805f609b6f8a48368c8de0044f88d5891d5f40fdd9c32cfa20968734998b05efea89655f677620360566538e6dcb6fbbc8324a35f550e7bada0f89e8426
   languageName: node
   linkType: hard
 
@@ -1356,125 +1328,125 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@lexical/a11y@npm:0.53.0":
-  version: 0.53.0
-  resolution: "@lexical/a11y@npm:0.53.0"
+"@lexical/a11y@npm:0.54.0":
+  version: 0.54.0
+  resolution: "@lexical/a11y@npm:0.54.0"
   dependencies:
-    "@lexical/extension": 0.53.0
-    "@lexical/utils": 0.53.0
-    lexical: 0.53.0
+    "@lexical/extension": 0.54.0
+    "@lexical/utils": 0.54.0
+    lexical: 0.54.0
   peerDependencies:
     typescript: ">=5.2"
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: 4cf20f432899fb806436584a7c26cbc4d1c23175a66622a71b5c3e24242a01fe60f96e9a11cfc5a0af2d199e8c535faac65c71d995e89fc23571be7fd2a2ebd0
+  checksum: 2909b1a24d347bb3cc0c7034ad74e7944aeaa51a23c3a30aa304c50ca7fbc67e505d465bde418a2395c5fab4baa9f166033bc13c6b471056ca61bdfabff65810
   languageName: node
   linkType: hard
 
-"@lexical/clipboard@npm:0.53.0":
-  version: 0.53.0
-  resolution: "@lexical/clipboard@npm:0.53.0"
+"@lexical/clipboard@npm:0.54.0":
+  version: 0.54.0
+  resolution: "@lexical/clipboard@npm:0.54.0"
   dependencies:
-    "@lexical/extension": 0.53.0
-    "@lexical/html": 0.53.0
-    "@lexical/internal": 0.53.0
-    "@lexical/list": 0.53.0
-    "@lexical/selection": 0.53.0
-    "@lexical/utils": 0.53.0
+    "@lexical/extension": 0.54.0
+    "@lexical/html": 0.54.0
+    "@lexical/internal": 0.54.0
+    "@lexical/list": 0.54.0
+    "@lexical/selection": 0.54.0
+    "@lexical/utils": 0.54.0
     "@types/trusted-types": ^2.0.7
-    lexical: 0.53.0
+    lexical: 0.54.0
   peerDependencies:
     typescript: ">=5.2"
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: cbd8a54019910fcbaf7ba3f0428a5b871289bf6080f313b688cb581bc90a8af5e238ee65d931effcf4144d425c303c9457ead8fbff308116f3369fb3b4ff30b7
+  checksum: f5c56bcd6d4912eec5a76a9990aa557e26f01193e2074dcb247e3e1610a56918530995edeada27b3c5bfc53b744bd59a593fc41603f48c2c3b766f2ef42f71b0
   languageName: node
   linkType: hard
 
-"@lexical/code-core@npm:0.53.0":
-  version: 0.53.0
-  resolution: "@lexical/code-core@npm:0.53.0"
+"@lexical/code-core@npm:0.54.0":
+  version: 0.54.0
+  resolution: "@lexical/code-core@npm:0.54.0"
   dependencies:
-    "@lexical/extension": 0.53.0
-    "@lexical/html": 0.53.0
-    "@lexical/internal": 0.53.0
-    "@lexical/utils": 0.53.0
-    lexical: 0.53.0
+    "@lexical/extension": 0.54.0
+    "@lexical/html": 0.54.0
+    "@lexical/internal": 0.54.0
+    "@lexical/utils": 0.54.0
+    lexical: 0.54.0
   peerDependencies:
     typescript: ">=5.2"
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: d65b6683dfcbb6100e97d16a79c7fe5ea8750d23c759266225ecaf692c9df4fde3ce7f1e8244a17491436505bf93f379d6b33bc6ea1195e5531d7f6af4644b0a
+  checksum: 8fa08fb7268f4acaf6e6a6411d3bc4abd2958775d0862b9609232d31d27449420a16e5f9ae90f5e59108a8a55556fe6088f7dfb628255b694f8d278d05c1badd
   languageName: node
   linkType: hard
 
-"@lexical/code-prism@npm:^0.53.0":
-  version: 0.53.0
-  resolution: "@lexical/code-prism@npm:0.53.0"
+"@lexical/code-prism@npm:^0.54.0":
+  version: 0.54.0
+  resolution: "@lexical/code-prism@npm:0.54.0"
   dependencies:
-    "@lexical/code-core": 0.53.0
-    "@lexical/extension": 0.53.0
-    lexical: 0.53.0
+    "@lexical/code-core": 0.54.0
+    "@lexical/extension": 0.54.0
+    lexical: 0.54.0
     prismjs: ^1.30.0
   peerDependencies:
     typescript: ">=5.2"
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: 61a27b0d616ce727b8170600d4c643c49826e2d167810e8a7efbefaf22105e1672f0a991cd734eebb65191093d5731dbf21dd46b873d84b9b1ff8ea730bcafaa
+  checksum: e5c9cbb1a0dcc619a8f46936b1f24ba6714842f15a53b0d13f9213cf21f78b5f2b79193524f0192c7b842e3da9a1f2c8985760ca07f06290c4247d514c95b9bc
   languageName: node
   linkType: hard
 
-"@lexical/code-shiki@npm:^0.53.0":
-  version: 0.53.0
-  resolution: "@lexical/code-shiki@npm:0.53.0"
+"@lexical/code-shiki@npm:^0.54.0":
+  version: 0.54.0
+  resolution: "@lexical/code-shiki@npm:0.54.0"
   dependencies:
-    "@lexical/code-core": 0.53.0
-    "@lexical/extension": 0.53.0
+    "@lexical/code-core": 0.54.0
+    "@lexical/extension": 0.54.0
     "@shikijs/core": ^4.4.3
     "@shikijs/engine-javascript": ^4.4.3
     "@shikijs/langs": ^4.4.3
     "@shikijs/themes": ^4.4.3
-    lexical: 0.53.0
+    lexical: 0.54.0
     shiki: ^4.4.3
   peerDependencies:
     typescript: ">=5.2"
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: db9334dfeeb89a72e65fd7858d01cc70a3e97e5ddb94390df30934d27394bba661f62a0501210cae873c3ad48e04e62602c10d634da5e8ffc0292e5c0a3f24c4
+  checksum: aa2cbd0737c97dc7cde5750110f86b7220b12e54fb8d977bfb8f72df1d6958c56aa3a575f3cf1d06e4fbf47aad0c345683f0fb8f969f9d7d5f3faf666265d5e8
   languageName: node
   linkType: hard
 
-"@lexical/code@npm:0.53.0":
-  version: 0.53.0
-  resolution: "@lexical/code@npm:0.53.0"
+"@lexical/code@npm:0.54.0":
+  version: 0.54.0
+  resolution: "@lexical/code@npm:0.54.0"
   dependencies:
-    "@lexical/code-core": 0.53.0
-    "@lexical/extension": 0.53.0
-    lexical: 0.53.0
+    "@lexical/code-core": 0.54.0
+    "@lexical/extension": 0.54.0
+    lexical: 0.54.0
   peerDependencies:
     typescript: ">=5.2"
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: 3433d6a039c6c3a92272565c8ba04d9c7569f603a173aee96d948ce2c822768d4cc94751626d22aef48282ef8afa3806c0fa1e4d76cab4f80746d8a3dfd83300
+  checksum: 2186523d29dc8b460985e33ae18f89e3a2de76f39847829a5c9e0a589ac04114b9a16edc2422ad21515328e4f6d17f544cc56402cdfc39dbf1abeea31314e286
   languageName: node
   linkType: hard
 
-"@lexical/devtools-core@npm:0.53.0":
-  version: 0.53.0
-  resolution: "@lexical/devtools-core@npm:0.53.0"
+"@lexical/devtools-core@npm:0.54.0":
+  version: 0.54.0
+  resolution: "@lexical/devtools-core@npm:0.54.0"
   dependencies:
-    "@lexical/html": 0.53.0
-    "@lexical/link": 0.53.0
-    "@lexical/mark": 0.53.0
-    "@lexical/table": 0.53.0
-    "@lexical/utils": 0.53.0
-    lexical: 0.53.0
+    "@lexical/html": 0.54.0
+    "@lexical/link": 0.54.0
+    "@lexical/mark": 0.54.0
+    "@lexical/table": 0.54.0
+    "@lexical/utils": 0.54.0
+    lexical: 0.54.0
   peerDependencies:
     react: ">=18.x"
     react-dom: ">=18.x"
@@ -1482,252 +1454,252 @@ __metadata:
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: 19d5d9c5298c22862e3e357a33ae43b6824060cb877e1798d8856005b039a0b075c32f10881a65e8f15459c40dfc16e048c086d95bfd4e3852bd33dba44af246
+  checksum: b1fd413b328c37143a203eb8a507a2f46b3de602f7b9d32a674922eb060b2897f6511a8df444c8ab2e147ef098d38a8cef099b2223e92a181660a71db57ffdfa
   languageName: node
   linkType: hard
 
-"@lexical/dragon@npm:0.53.0":
-  version: 0.53.0
-  resolution: "@lexical/dragon@npm:0.53.0"
+"@lexical/dragon@npm:0.54.0":
+  version: 0.54.0
+  resolution: "@lexical/dragon@npm:0.54.0"
   dependencies:
-    "@lexical/extension": 0.53.0
-    lexical: 0.53.0
+    "@lexical/extension": 0.54.0
+    lexical: 0.54.0
   peerDependencies:
     typescript: ">=5.2"
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: 5e4d248e5fe73dca127a7f307a244f28125679da44d65c2cfc23d976cfb7b3e87e6c6aa0539d0c46b6bd31383a93729ec9daefe4d73ece2bd930c4315f0aa04f
+  checksum: 491c5087f2d039c921ec80f24a52f216b4d2890810eee5f281da3bbc98dd83c12d6b165c47a6a7a6062ab18ac5bdfaa1d5b3c058a5a0dbf4f1ac75ff1cdc5b80
   languageName: node
   linkType: hard
 
-"@lexical/extension@npm:0.53.0":
-  version: 0.53.0
-  resolution: "@lexical/extension@npm:0.53.0"
+"@lexical/extension@npm:0.54.0":
+  version: 0.54.0
+  resolution: "@lexical/extension@npm:0.54.0"
   dependencies:
-    "@lexical/internal": 0.53.0
-    "@lexical/utils": 0.53.0
+    "@lexical/internal": 0.54.0
+    "@lexical/utils": 0.54.0
     "@preact/signals-core": ^1.14.4
-    lexical: 0.53.0
+    lexical: 0.54.0
   peerDependencies:
     typescript: ">=5.2"
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: 97a1d4c0050c83d8cb871c121b143d9c45d18cb6a1b977f4168a7d39eab5e02239958c6b8c4e1dd5cc7d9e75f6c73da74059bb56b0dc5d80ae3ba212bee60418
+  checksum: 5f22d1fab055752b5f549fbaed5c71979751898f196527e1e2669f669a34d8e8fd7a4f8cb9e6f5046908ce51267d72535de9bccd81274fad40b3f950c2a4d4b3
   languageName: node
   linkType: hard
 
-"@lexical/file@npm:0.53.0":
-  version: 0.53.0
-  resolution: "@lexical/file@npm:0.53.0"
+"@lexical/file@npm:0.54.0":
+  version: 0.54.0
+  resolution: "@lexical/file@npm:0.54.0"
   dependencies:
-    lexical: 0.53.0
+    lexical: 0.54.0
   peerDependencies:
     typescript: ">=5.2"
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: 7226ed4b736c084cb0e16f71e3d35f5d80b4bfa2875ef30d6790797abe2a25e65fbadba8c00d7d01a6c52b17c13a6fe8b42dc4983cdf03990d61abf0a078b654
+  checksum: afc1d1fcc0ce91f4f0a437df7003b63b2756cbf37859de15eebe52a0b9330530ad94499ad6cbf69252fc3a242185c558bd484fe6e9e8543439cb2f04b84367cc
   languageName: node
   linkType: hard
 
-"@lexical/hashtag@npm:0.53.0":
-  version: 0.53.0
-  resolution: "@lexical/hashtag@npm:0.53.0"
+"@lexical/hashtag@npm:0.54.0":
+  version: 0.54.0
+  resolution: "@lexical/hashtag@npm:0.54.0"
   dependencies:
-    "@lexical/text": 0.53.0
-    "@lexical/utils": 0.53.0
-    lexical: 0.53.0
+    "@lexical/text": 0.54.0
+    "@lexical/utils": 0.54.0
+    lexical: 0.54.0
   peerDependencies:
     typescript: ">=5.2"
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: 557b54dba05c9b2058d4a11485bdf1c06d4bacf6828dc4a725bd8334d49d8755d176d466e030c87ceb4ff9dac1ccbb90da38c048297008ae8d4daf525ac21978
+  checksum: 878b4116b14e8e280a9fd85275233907ff78ff602ac903176cde5836f9508384224a4580834f580f6f0e32591cdce8ab0333e71305a25258a7cd1044b2e3186c
   languageName: node
   linkType: hard
 
-"@lexical/history@npm:0.53.0":
-  version: 0.53.0
-  resolution: "@lexical/history@npm:0.53.0"
+"@lexical/history@npm:0.54.0":
+  version: 0.54.0
+  resolution: "@lexical/history@npm:0.54.0"
   dependencies:
-    "@lexical/extension": 0.53.0
-    "@lexical/utils": 0.53.0
-    lexical: 0.53.0
+    "@lexical/extension": 0.54.0
+    "@lexical/utils": 0.54.0
+    lexical: 0.54.0
   peerDependencies:
     typescript: ">=5.2"
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: 068c13f4a1d670d488d96f8fc01c51588f159235fa886824e42a21631983d5890da79d2d273c5feded2a07352a035c65893f628f1fccbf83e11d25ce9b463d1a
+  checksum: 5a315f62307b37500d748e4f452f586c605e65241fb4a4f34278928315909c47a695235533ff535f110eb20540186159ab7894a45b09329554f6f1ad4e587636
   languageName: node
   linkType: hard
 
-"@lexical/html@npm:0.53.0":
-  version: 0.53.0
-  resolution: "@lexical/html@npm:0.53.0"
+"@lexical/html@npm:0.54.0":
+  version: 0.54.0
+  resolution: "@lexical/html@npm:0.54.0"
   dependencies:
-    "@lexical/extension": 0.53.0
-    "@lexical/internal": 0.53.0
-    "@lexical/selection": 0.53.0
-    "@lexical/utils": 0.53.0
-    lexical: 0.53.0
+    "@lexical/extension": 0.54.0
+    "@lexical/internal": 0.54.0
+    "@lexical/selection": 0.54.0
+    "@lexical/utils": 0.54.0
+    lexical: 0.54.0
   peerDependencies:
     typescript: ">=5.2"
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: a5c6979c187bee1f82c8496d14b34c82b53117cec86cc1ef14598b7dcc7faf3dc547ba9d77f5f6c79a08325f48bdad37d1fc2587d73fc6adbe0c423b6b96d038
+  checksum: dca565027aeb39cc1128ba4aef3d7952586a0d6e40fbf3fe6243cb5e1ca83cf09986785c2fdaa572ffd57f208271d85479837fb71f099a3192e4a63c4ebfb1b3
   languageName: node
   linkType: hard
 
-"@lexical/internal@npm:0.53.0":
-  version: 0.53.0
-  resolution: "@lexical/internal@npm:0.53.0"
+"@lexical/internal@npm:0.54.0":
+  version: 0.54.0
+  resolution: "@lexical/internal@npm:0.54.0"
   peerDependencies:
     typescript: ">=5.2"
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: 49e5655ee4ed32b3967e887fea0224e619b00d22640d5a18f3d3e8f7b20f29972f57a16b8b23392876028f4eb1b586162400f1d3d7da9a2be43655616a7767e9
+  checksum: 9894de62f1c3c1ee52456df015702f48c2d0bcd51881082f335e61a98c54f1474493a725301be70f0efaf566dbc5b41797145cf0184d5badb568dfb03722e7c2
   languageName: node
   linkType: hard
 
-"@lexical/link@npm:0.53.0":
-  version: 0.53.0
-  resolution: "@lexical/link@npm:0.53.0"
+"@lexical/link@npm:0.54.0":
+  version: 0.54.0
+  resolution: "@lexical/link@npm:0.54.0"
   dependencies:
-    "@lexical/a11y": 0.53.0
-    "@lexical/extension": 0.53.0
-    "@lexical/html": 0.53.0
-    "@lexical/internal": 0.53.0
-    "@lexical/utils": 0.53.0
-    lexical: 0.53.0
+    "@lexical/a11y": 0.54.0
+    "@lexical/extension": 0.54.0
+    "@lexical/html": 0.54.0
+    "@lexical/internal": 0.54.0
+    "@lexical/utils": 0.54.0
+    lexical: 0.54.0
   peerDependencies:
     typescript: ">=5.2"
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: d5d6e0104dbe2178db5c75d91c3e78b7a9e126466b7d6600f68e3afebefae3ac8a9835ce41a58bcd9588b5f491d7794af26ea579cf21e315e78846d5c1adacfd
+  checksum: 9f5496a91a0b773ac6321fdb399caf186cc45e9829e9e4d906478ebba60b10b28878a2723ff61a1268dd9a525f660bda1eecf5b467355761582bd7e70aab055e
   languageName: node
   linkType: hard
 
-"@lexical/list@npm:0.53.0":
-  version: 0.53.0
-  resolution: "@lexical/list@npm:0.53.0"
+"@lexical/list@npm:0.54.0":
+  version: 0.54.0
+  resolution: "@lexical/list@npm:0.54.0"
   dependencies:
-    "@lexical/extension": 0.53.0
-    "@lexical/html": 0.53.0
-    "@lexical/internal": 0.53.0
-    "@lexical/utils": 0.53.0
-    lexical: 0.53.0
+    "@lexical/extension": 0.54.0
+    "@lexical/html": 0.54.0
+    "@lexical/internal": 0.54.0
+    "@lexical/utils": 0.54.0
+    lexical: 0.54.0
   peerDependencies:
     typescript: ">=5.2"
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: 13cfa8bda6e5a64ab6466b2b6b8f22029da2e2b03cbe1d385266740c164391018d4f9c326c5809cc701d5e411d6b6f1034bd961a535e9dc1e5afe503b068c925
+  checksum: f0f3a536a638fb53de298a92a963df7fd80cf2172e40acb8e72b354fef8eefbf6181d7c723909915ee6b06f82c92895a7776c211933d676f25192b65315a2b6b
   languageName: node
   linkType: hard
 
-"@lexical/mark@npm:0.53.0":
-  version: 0.53.0
-  resolution: "@lexical/mark@npm:0.53.0"
+"@lexical/mark@npm:0.54.0":
+  version: 0.54.0
+  resolution: "@lexical/mark@npm:0.54.0"
   dependencies:
-    "@lexical/extension": 0.53.0
-    "@lexical/html": 0.53.0
-    "@lexical/internal": 0.53.0
-    "@lexical/utils": 0.53.0
-    lexical: 0.53.0
+    "@lexical/extension": 0.54.0
+    "@lexical/html": 0.54.0
+    "@lexical/internal": 0.54.0
+    "@lexical/utils": 0.54.0
+    lexical: 0.54.0
   peerDependencies:
     typescript: ">=5.2"
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: 67f8f552ec2b8e17eb0f3a065b247473fa4fc419e9f3643c74137e951db8bfbc4cb6e594a438e0dd90746a7ded510d90cbbf590861c371f89f5dc6858b4ff462
+  checksum: 56bbc20610e7e31231253461e459680ccb537426c4134532ac2d2315fcfc080e14958d5b0b63cd51cac21bde487a61e730a57a55c46293cc4ca9b32ab3c7e65a
   languageName: node
   linkType: hard
 
-"@lexical/markdown@npm:0.53.0":
-  version: 0.53.0
-  resolution: "@lexical/markdown@npm:0.53.0"
+"@lexical/markdown@npm:0.54.0":
+  version: 0.54.0
+  resolution: "@lexical/markdown@npm:0.54.0"
   dependencies:
-    "@lexical/code-core": 0.53.0
-    "@lexical/internal": 0.53.0
-    "@lexical/link": 0.53.0
-    "@lexical/list": 0.53.0
-    "@lexical/rich-text": 0.53.0
-    "@lexical/selection": 0.53.0
-    "@lexical/text": 0.53.0
-    "@lexical/utils": 0.53.0
-    lexical: 0.53.0
+    "@lexical/code-core": 0.54.0
+    "@lexical/internal": 0.54.0
+    "@lexical/link": 0.54.0
+    "@lexical/list": 0.54.0
+    "@lexical/rich-text": 0.54.0
+    "@lexical/selection": 0.54.0
+    "@lexical/text": 0.54.0
+    "@lexical/utils": 0.54.0
+    lexical: 0.54.0
   peerDependencies:
     typescript: ">=5.2"
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: f78ed2166454de09db65e15ba1ab7839154cc2d2ca2a8aeb29b3f7ffec928c02d51efe08f11c04fa199eebc0bc48e6a6b14a9e48eda71e84fa80b4ca1bbac5b1
+  checksum: 992fde5c4ad3e634072efbb076785dbf563aec029741e08e51a385ae4f80a7c059c3ae20d5bcc36675918d8cc5bdf4f05315cad4e77b02325e272ff2e68daced
   languageName: node
   linkType: hard
 
-"@lexical/overflow@npm:0.53.0":
-  version: 0.53.0
-  resolution: "@lexical/overflow@npm:0.53.0"
+"@lexical/overflow@npm:0.54.0":
+  version: 0.54.0
+  resolution: "@lexical/overflow@npm:0.54.0"
   dependencies:
-    lexical: 0.53.0
+    lexical: 0.54.0
   peerDependencies:
     typescript: ">=5.2"
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: 6148b0a686a59af3890702e54158edda11e6347bfbbd0cd80d8c7d0c3a22fafe2e4ad013aa88d89b93acd42e62a23e496a4b6a4b9288a882218fc5a8df371836
+  checksum: bd80ccbfb928d3dde5365c882613197a0aece3b22eb0eb61db8755cbc39c7819b55df9bf04fd3a3ab757ea53c58585234311ecda81034cb9a6bf6d6fca088c96
   languageName: node
   linkType: hard
 
-"@lexical/plain-text@npm:0.53.0":
-  version: 0.53.0
-  resolution: "@lexical/plain-text@npm:0.53.0"
+"@lexical/plain-text@npm:0.54.0":
+  version: 0.54.0
+  resolution: "@lexical/plain-text@npm:0.54.0"
   dependencies:
-    "@lexical/clipboard": 0.53.0
-    "@lexical/dragon": 0.53.0
-    "@lexical/extension": 0.53.0
-    "@lexical/selection": 0.53.0
-    "@lexical/utils": 0.53.0
-    lexical: 0.53.0
+    "@lexical/clipboard": 0.54.0
+    "@lexical/dragon": 0.54.0
+    "@lexical/extension": 0.54.0
+    "@lexical/selection": 0.54.0
+    "@lexical/utils": 0.54.0
+    lexical: 0.54.0
   peerDependencies:
     typescript: ">=5.2"
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: 8f93091ca5f1df92a606c13ca1c11f7127374d501ce38cf077463718cd2c09ec9fb5b208b83c22bb1d4bd361bb361d4b0bacf339d3dd0f6a6d5c48e7abc8d659
+  checksum: 9cb3ec503937e98851e9138a1ad65debe31dc00fe82437e33b900d8794eb2e18e45adeae08e3705cafaf6eb4edd234e3b6c03eb1299c499b5a1b2c15d9b1447b
   languageName: node
   linkType: hard
 
-"@lexical/react@npm:0.53.0":
-  version: 0.53.0
-  resolution: "@lexical/react@npm:0.53.0"
+"@lexical/react@npm:0.54.0":
+  version: 0.54.0
+  resolution: "@lexical/react@npm:0.54.0"
   dependencies:
     "@floating-ui/react": ^0.27.19
-    "@lexical/a11y": 0.53.0
-    "@lexical/devtools-core": 0.53.0
-    "@lexical/dragon": 0.53.0
-    "@lexical/extension": 0.53.0
-    "@lexical/hashtag": 0.53.0
-    "@lexical/history": 0.53.0
-    "@lexical/internal": 0.53.0
-    "@lexical/link": 0.53.0
-    "@lexical/list": 0.53.0
-    "@lexical/mark": 0.53.0
-    "@lexical/markdown": 0.53.0
-    "@lexical/overflow": 0.53.0
-    "@lexical/plain-text": 0.53.0
-    "@lexical/rich-text": 0.53.0
-    "@lexical/table": 0.53.0
-    "@lexical/text": 0.53.0
-    "@lexical/utils": 0.53.0
-    "@lexical/yjs": 0.53.0
-    lexical: 0.53.0
+    "@lexical/a11y": 0.54.0
+    "@lexical/devtools-core": 0.54.0
+    "@lexical/dragon": 0.54.0
+    "@lexical/extension": 0.54.0
+    "@lexical/hashtag": 0.54.0
+    "@lexical/history": 0.54.0
+    "@lexical/internal": 0.54.0
+    "@lexical/link": 0.54.0
+    "@lexical/list": 0.54.0
+    "@lexical/mark": 0.54.0
+    "@lexical/markdown": 0.54.0
+    "@lexical/overflow": 0.54.0
+    "@lexical/plain-text": 0.54.0
+    "@lexical/rich-text": 0.54.0
+    "@lexical/table": 0.54.0
+    "@lexical/text": 0.54.0
+    "@lexical/utils": 0.54.0
+    "@lexical/yjs": 0.54.0
+    lexical: 0.54.0
   peerDependencies:
     react: ">=18.x"
     react-dom: ">=18.x"
@@ -1738,110 +1710,112 @@ __metadata:
       optional: true
     yjs:
       optional: true
-  checksum: dc80bdd438f3c6fb28efe4d72481a779ed0ae2d1bbd19f0e5dcb39746520bce849e9e941353854a2e17c62b8e17274ee46441ce566b4904e34aebca4733bd69b
+  checksum: 3c4e47d50d539e5af689acbc08f614ab1de1a8b83122260cf87b9b68ac1a3de70839cf78754e6c4146e46d3063bb6ec0d4e299c8b8b86661cff8f6314ba8eb9a
   languageName: node
   linkType: hard
 
-"@lexical/rich-text@npm:0.53.0":
-  version: 0.53.0
-  resolution: "@lexical/rich-text@npm:0.53.0"
+"@lexical/rich-text@npm:0.54.0":
+  version: 0.54.0
+  resolution: "@lexical/rich-text@npm:0.54.0"
   dependencies:
-    "@lexical/a11y": 0.53.0
-    "@lexical/clipboard": 0.53.0
-    "@lexical/dragon": 0.53.0
-    "@lexical/extension": 0.53.0
-    "@lexical/html": 0.53.0
-    "@lexical/selection": 0.53.0
-    "@lexical/utils": 0.53.0
-    lexical: 0.53.0
+    "@lexical/a11y": 0.54.0
+    "@lexical/clipboard": 0.54.0
+    "@lexical/dragon": 0.54.0
+    "@lexical/extension": 0.54.0
+    "@lexical/html": 0.54.0
+    "@lexical/selection": 0.54.0
+    "@lexical/utils": 0.54.0
+    lexical: 0.54.0
   peerDependencies:
     typescript: ">=5.2"
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: 0fc2be41abd415cd8677691656d07ad3469fa3383d2a72169e063c4283129bde4fb050bfeb206d27f61063a7be1683fb001ad87dd7b6939a100b22a14def2fcc
+  checksum: fdbce0bd4eb2b32e5b96472c8bb6f2a30e7f74188912bc1cbbf32cac945fb54ddbcce628e488eef962179fedd0d4ca6c8917bb1c5a40f377b21e4138be15e61b
   languageName: node
   linkType: hard
 
-"@lexical/selection@npm:0.53.0":
-  version: 0.53.0
-  resolution: "@lexical/selection@npm:0.53.0"
+"@lexical/selection@npm:0.54.0":
+  version: 0.54.0
+  resolution: "@lexical/selection@npm:0.54.0"
   dependencies:
-    "@lexical/internal": 0.53.0
-    lexical: 0.53.0
+    "@lexical/internal": 0.54.0
+    lexical: 0.54.0
   peerDependencies:
     typescript: ">=5.2"
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: c87264049bb2aeda877e9e7189987c30611e2bd7b2d4d196d273d11c76694c08c05177c16bb3670f9fbc8db743b749cd7c5ecdbc243f9d2f04db72c2a9b8dd8e
+  checksum: bdf20509b3a08cc6f04e7efdfd939e0c9359b43bfe60ba007c44636c77e1e85da9cbc9a9ffcb3d62d3ef779952ebcd2335d2b03d5df2f7ce8c926a29dbdea8b7
   languageName: node
   linkType: hard
 
-"@lexical/table@npm:0.53.0":
-  version: 0.53.0
-  resolution: "@lexical/table@npm:0.53.0"
+"@lexical/table@npm:0.54.0":
+  version: 0.54.0
+  resolution: "@lexical/table@npm:0.54.0"
   dependencies:
-    "@lexical/clipboard": 0.53.0
-    "@lexical/extension": 0.53.0
-    "@lexical/html": 0.53.0
-    "@lexical/internal": 0.53.0
-    "@lexical/utils": 0.53.0
-    lexical: 0.53.0
+    "@lexical/clipboard": 0.54.0
+    "@lexical/extension": 0.54.0
+    "@lexical/html": 0.54.0
+    "@lexical/internal": 0.54.0
+    "@lexical/utils": 0.54.0
+    lexical: 0.54.0
   peerDependencies:
     typescript: ">=5.2"
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: edc41a176a3e2511d4eb064db11d166a91b749d6e02a83aeb7dbc1d6854ef8bf4e2072fb1990970c04caca2b28eee7ec3fc9a9abeac32621e6ebcc5bc8ce95d7
+  checksum: 087685d5696bccb9b28db28fcee04334d4d4bf2a82e8f5fbe72d1d6ab865d862ebf84e05b7503c08434b334eb3fbbee09bf4ba2028135a45a863ef9796314cb8
   languageName: node
   linkType: hard
 
-"@lexical/text@npm:0.53.0":
-  version: 0.53.0
-  resolution: "@lexical/text@npm:0.53.0"
+"@lexical/text@npm:0.54.0":
+  version: 0.54.0
+  resolution: "@lexical/text@npm:0.54.0"
   dependencies:
-    "@lexical/internal": 0.53.0
-    lexical: 0.53.0
+    "@lexical/internal": 0.54.0
+    lexical: 0.54.0
   peerDependencies:
     typescript: ">=5.2"
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: 028c980b94c0430ab7452dd57e2909ed8d8e1210273ec1c2010ba4989ac1c035a77f68839690ade8bc7c2c85664e2e1ef8582b29f9ee1c49834c10a5be885d5b
+  checksum: 2cba094970fc8a4c1e145b27489b53d9b473233b5e96b32451830495b81a8fcec6095ec71722d18855769574d7f3cac3b0e73f4b4816b31d3f4f263d2224751f
   languageName: node
   linkType: hard
 
-"@lexical/utils@npm:0.53.0":
-  version: 0.53.0
-  resolution: "@lexical/utils@npm:0.53.0"
+"@lexical/utils@npm:0.54.0":
+  version: 0.54.0
+  resolution: "@lexical/utils@npm:0.54.0"
   dependencies:
-    "@lexical/internal": 0.53.0
-    "@lexical/selection": 0.53.0
-    lexical: 0.53.0
+    "@lexical/internal": 0.54.0
+    "@lexical/selection": 0.54.0
+    lexical: 0.54.0
   peerDependencies:
     typescript: ">=5.2"
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: 29e6b5a40d904405f76918792296fd2a3c46b8839258d8ea9fa9ba971f8b686fb61d07e77faf704d17075da7f976005402cbc181af06e65ff8495332c418fa45
+  checksum: 07eeceee94c72ba671337c7727cb629a791a539657399b5549247e956d85d200122dffdd0fefc56e255b77d16040ec90135a0318fe96c8edb71da17a94ce71ac
   languageName: node
   linkType: hard
 
-"@lexical/yjs@npm:0.53.0":
-  version: 0.53.0
-  resolution: "@lexical/yjs@npm:0.53.0"
+"@lexical/yjs@npm:0.54.0":
+  version: 0.54.0
+  resolution: "@lexical/yjs@npm:0.54.0"
   dependencies:
-    "@lexical/internal": 0.53.0
-    "@lexical/selection": 0.53.0
-    lexical: 0.53.0
+    "@lexical/internal": 0.54.0
+    "@lexical/selection": 0.54.0
+    lexical: 0.54.0
   peerDependencies:
     typescript: ">=5.2"
     yjs: ">=13.5.37"
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: 0f21d10a327258e0167328ee15f4ef65c66c1aa2895849d273867b8accc5f24afb380dc1b2259ad192ab86d250fe0b14413e23aa0229bc1812d6ea9576b83229
+    yjs:
+      optional: true
+  checksum: 1b0e6f8fe307a540e2cedc8a1bb49b7b0a84b873fcf068e6ec87ca19d31d3ef89013167c38a9d374e15a356c028e6d7c87cbe318169163705afe360c1fcdc28b
   languageName: node
   linkType: hard
 
@@ -1939,18 +1913,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@napi-rs/wasm-runtime@npm:1.2.6":
-  version: 1.2.6
-  resolution: "@napi-rs/wasm-runtime@npm:1.2.6"
-  dependencies:
-    "@tybys/wasm-util": ^0.10.3
-  peerDependencies:
-    "@emnapi/core": ^1.7.1 || 2.0.0-beta.2
-    "@emnapi/runtime": ^1.7.1 || 2.0.0-beta.2
-  checksum: e9740e75cf6ad305ea5d558b1f6fa6309d909bc0b83f827d8b39c41e5ae0b052c81f4419476d8d711804379b0049a2c5504e6fb7449e26decaabc8d901b78f97
-  languageName: node
-  linkType: hard
-
 "@nodelib/fs.scandir@npm:2.1.5":
   version: 2.1.5
   resolution: "@nodelib/fs.scandir@npm:2.1.5"
@@ -1987,10 +1949,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@oxc-project/types@npm:=0.156.0":
-  version: 0.156.0
-  resolution: "@oxc-project/types@npm:0.156.0"
-  checksum: 976486b9c31fc05f9c1bf56206ab9f8248653bb1d43956e3e5571f3f1b56ac4c91753d08c7852a10a2a79882ac8934134819de148ff9f2c6b30229f3be61ba8a
+"@oxc-project/types@npm:0.164.0, @oxc-project/types@npm:=0.164.0":
+  version: 0.164.0
+  resolution: "@oxc-project/types@npm:0.164.0"
+  checksum: 22ab1afc982c80f7c2e5c19a027ea310bd6af5fef67767631fa0c1baac80a029513d43d8ee0a71d6267fdbe2677f49149520dd577b60acb030ecaaa2417188e1
   languageName: node
   linkType: hard
 
@@ -2678,118 +2640,116 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@rolldown/binding-android-arm-eabi@npm:1.2.19":
-  version: 1.2.19
-  resolution: "@rolldown/binding-android-arm-eabi@npm:1.2.19"
+"@rolldown/binding-android-arm-eabi@npm:1.6.0":
+  version: 1.6.0
+  resolution: "@rolldown/binding-android-arm-eabi@npm:1.6.0"
   conditions: os=android & cpu=arm
   languageName: node
   linkType: hard
 
-"@rolldown/binding-android-arm64@npm:1.2.19":
-  version: 1.2.19
-  resolution: "@rolldown/binding-android-arm64@npm:1.2.19"
+"@rolldown/binding-android-arm64@npm:1.6.0":
+  version: 1.6.0
+  resolution: "@rolldown/binding-android-arm64@npm:1.6.0"
   conditions: os=android & cpu=arm64
   languageName: node
   linkType: hard
 
-"@rolldown/binding-darwin-arm64@npm:1.2.19":
-  version: 1.2.19
-  resolution: "@rolldown/binding-darwin-arm64@npm:1.2.19"
+"@rolldown/binding-darwin-arm64@npm:1.6.0":
+  version: 1.6.0
+  resolution: "@rolldown/binding-darwin-arm64@npm:1.6.0"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
 
-"@rolldown/binding-darwin-x64@npm:1.2.19":
-  version: 1.2.19
-  resolution: "@rolldown/binding-darwin-x64@npm:1.2.19"
+"@rolldown/binding-darwin-x64@npm:1.6.0":
+  version: 1.6.0
+  resolution: "@rolldown/binding-darwin-x64@npm:1.6.0"
   conditions: os=darwin & cpu=x64
   languageName: node
   linkType: hard
 
-"@rolldown/binding-freebsd-x64@npm:1.2.19":
-  version: 1.2.19
-  resolution: "@rolldown/binding-freebsd-x64@npm:1.2.19"
+"@rolldown/binding-freebsd-x64@npm:1.6.0":
+  version: 1.6.0
+  resolution: "@rolldown/binding-freebsd-x64@npm:1.6.0"
   conditions: os=freebsd & cpu=x64
   languageName: node
   linkType: hard
 
-"@rolldown/binding-linux-arm-gnueabihf@npm:1.2.19":
-  version: 1.2.19
-  resolution: "@rolldown/binding-linux-arm-gnueabihf@npm:1.2.19"
+"@rolldown/binding-linux-arm-gnueabihf@npm:1.6.0":
+  version: 1.6.0
+  resolution: "@rolldown/binding-linux-arm-gnueabihf@npm:1.6.0"
   conditions: os=linux & cpu=arm
   languageName: node
   linkType: hard
 
-"@rolldown/binding-linux-arm64-gnu@npm:1.2.19":
-  version: 1.2.19
-  resolution: "@rolldown/binding-linux-arm64-gnu@npm:1.2.19"
+"@rolldown/binding-linux-arm64-gnu@npm:1.6.0":
+  version: 1.6.0
+  resolution: "@rolldown/binding-linux-arm64-gnu@npm:1.6.0"
   conditions: os=linux & cpu=arm64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@rolldown/binding-linux-arm64-musl@npm:1.2.19":
-  version: 1.2.19
-  resolution: "@rolldown/binding-linux-arm64-musl@npm:1.2.19"
+"@rolldown/binding-linux-arm64-musl@npm:1.6.0":
+  version: 1.6.0
+  resolution: "@rolldown/binding-linux-arm64-musl@npm:1.6.0"
   conditions: os=linux & cpu=arm64 & libc=musl
   languageName: node
   linkType: hard
 
-"@rolldown/binding-linux-ppc64-gnu@npm:1.2.19":
-  version: 1.2.19
-  resolution: "@rolldown/binding-linux-ppc64-gnu@npm:1.2.19"
+"@rolldown/binding-linux-ppc64-gnu@npm:1.6.0":
+  version: 1.6.0
+  resolution: "@rolldown/binding-linux-ppc64-gnu@npm:1.6.0"
   conditions: os=linux & cpu=ppc64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@rolldown/binding-linux-s390x-gnu@npm:1.2.19":
-  version: 1.2.19
-  resolution: "@rolldown/binding-linux-s390x-gnu@npm:1.2.19"
+"@rolldown/binding-linux-s390x-gnu@npm:1.6.0":
+  version: 1.6.0
+  resolution: "@rolldown/binding-linux-s390x-gnu@npm:1.6.0"
   conditions: os=linux & cpu=s390x & libc=glibc
   languageName: node
   linkType: hard
 
-"@rolldown/binding-linux-x64-gnu@npm:1.2.19":
-  version: 1.2.19
-  resolution: "@rolldown/binding-linux-x64-gnu@npm:1.2.19"
+"@rolldown/binding-linux-x64-gnu@npm:1.6.0":
+  version: 1.6.0
+  resolution: "@rolldown/binding-linux-x64-gnu@npm:1.6.0"
   conditions: os=linux & cpu=x64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@rolldown/binding-linux-x64-musl@npm:1.2.19":
-  version: 1.2.19
-  resolution: "@rolldown/binding-linux-x64-musl@npm:1.2.19"
+"@rolldown/binding-linux-x64-musl@npm:1.6.0":
+  version: 1.6.0
+  resolution: "@rolldown/binding-linux-x64-musl@npm:1.6.0"
   conditions: os=linux & cpu=x64 & libc=musl
   languageName: node
   linkType: hard
 
-"@rolldown/binding-openharmony-arm64@npm:1.2.19":
-  version: 1.2.19
-  resolution: "@rolldown/binding-openharmony-arm64@npm:1.2.19"
+"@rolldown/binding-openharmony-arm64@npm:1.6.0":
+  version: 1.6.0
+  resolution: "@rolldown/binding-openharmony-arm64@npm:1.6.0"
   conditions: os=openharmony & cpu=arm64
   languageName: node
   linkType: hard
 
-"@rolldown/binding-wasm32-wasi@npm:1.2.19":
-  version: 1.2.19
-  resolution: "@rolldown/binding-wasm32-wasi@npm:1.2.19"
+"@rolldown/binding-wasm32-wasi@npm:1.6.0":
+  version: 1.6.0
+  resolution: "@rolldown/binding-wasm32-wasi@npm:1.6.0"
   dependencies:
-    "@emnapi/core": 2.0.0-beta.2
-    "@emnapi/runtime": 2.0.0-beta.2
-    "@napi-rs/wasm-runtime": 1.2.6
+    "@oxc-project/types": 0.164.0
   conditions: cpu=wasm32
   languageName: node
   linkType: hard
 
-"@rolldown/binding-win32-arm64-msvc@npm:1.2.19":
-  version: 1.2.19
-  resolution: "@rolldown/binding-win32-arm64-msvc@npm:1.2.19"
+"@rolldown/binding-win32-arm64-msvc@npm:1.6.0":
+  version: 1.6.0
+  resolution: "@rolldown/binding-win32-arm64-msvc@npm:1.6.0"
   conditions: os=win32 & cpu=arm64
   languageName: node
   linkType: hard
 
-"@rolldown/binding-win32-x64-msvc@npm:1.2.19":
-  version: 1.2.19
-  resolution: "@rolldown/binding-win32-x64-msvc@npm:1.2.19"
+"@rolldown/binding-win32-x64-msvc@npm:1.6.0":
+  version: 1.6.0
+  resolution: "@rolldown/binding-win32-x64-msvc@npm:1.6.0"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
@@ -3563,15 +3523,6 @@ __metadata:
   version: 0.2.0
   resolution: "@trysound/sax@npm:0.2.0"
   checksum: 11226c39b52b391719a2a92e10183e4260d9651f86edced166da1d95f39a0a1eaa470e44d14ac685ccd6d3df7e2002433782872c0feeb260d61e80f21250e65c
-  languageName: node
-  linkType: hard
-
-"@tybys/wasm-util@npm:^0.10.3":
-  version: 0.10.4
-  resolution: "@tybys/wasm-util@npm:0.10.4"
-  dependencies:
-    tslib: ^2.4.0
-  checksum: e4ae233396d35bad484b7cb646d14ccf4841dbd5e6d9312e6b3ca4e3fcf767c442fd0e81daba1307b1d02990af739ce79e1631d3d94e66e3b1436ae68e7b338c
   languageName: node
   linkType: hard
 
@@ -4478,20 +4429,20 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@volar/language-core@npm:2.4.30":
-  version: 2.4.30
-  resolution: "@volar/language-core@npm:2.4.30"
+"@volar/language-core@npm:2.4.35":
+  version: 2.4.35
+  resolution: "@volar/language-core@npm:2.4.35"
   dependencies:
-    "@volar/source-map": 2.4.30
-  checksum: 71099f2c89920efed5d196bb88dbcca818cd1ae4128df181d2fd57092104c93174ccc5c17e50baa5ebcbff4d9ec1a2abf741fb7fe11e083d7d2a70e589c64ad4
+    "@volar/source-map": 2.4.35
+  checksum: a8a541291468875beda40431440c954096c30f00f17a400c6fc837a68b8b0448d39a67cebd0766efe72ed296d765648498da4f0e2aa55b762a22d2b679d1b8ca
   languageName: node
   linkType: hard
 
-"@volar/language-service@npm:2.4.30":
-  version: 2.4.30
-  resolution: "@volar/language-service@npm:2.4.30"
+"@volar/language-service@npm:2.4.35":
+  version: 2.4.35
+  resolution: "@volar/language-service@npm:2.4.35"
   dependencies:
-    "@volar/language-core": 2.4.30
+    "@volar/language-core": 2.4.35
     vscode-languageserver-protocol: ^3.17.5
     vscode-languageserver-textdocument: ^1.0.11
     vscode-uri: ^3.0.8
@@ -4500,23 +4451,23 @@ __metadata:
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: b3122a4324b4ef648bb580d0326481bf77cc7fffc50e6b9b63183ee953546102d4e6fd61aabd05011fd413ee378de860b51dc5768debf415db30415cf5e3b38a
+  checksum: 838290231001cf38e6dc0dbf3581fbeefa4d3ad3e2a78668bf769757856e8b19ac64ce62c0a67f5746f551b0b0a7efb5a531af533005949d56403d7646265e4e
   languageName: node
   linkType: hard
 
-"@volar/source-map@npm:2.4.30":
-  version: 2.4.30
-  resolution: "@volar/source-map@npm:2.4.30"
-  checksum: 6afd8e24b95e87014a236646547b8422fdf35149a6ecb92b2107af72129e4a4a1ecc5a61a1e14115a882daed23e706109f546472aba79e31e55a659d197d4b4b
+"@volar/source-map@npm:2.4.35":
+  version: 2.4.35
+  resolution: "@volar/source-map@npm:2.4.35"
+  checksum: 96723d77d4f9dfa472a6ceeb7ec51d5166ae5fa5202c57aeddbd35adba0c524b350e2562aba7d095b6e312dd3e9eb56fd27d9ec1dde04225b6a455c02f1b20ca
   languageName: node
   linkType: hard
 
-"@volar/typescript@npm:2.4.30":
-  version: 2.4.30
-  resolution: "@volar/typescript@npm:2.4.30"
+"@volar/typescript@npm:2.4.35":
+  version: 2.4.35
+  resolution: "@volar/typescript@npm:2.4.35"
   dependencies:
-    "@volar/language-core": 2.4.30
-    "@volar/language-service": 2.4.30
+    "@volar/language-core": 2.4.35
+    "@volar/language-service": 2.4.35
     path-browserify: ^1.0.1
     vscode-uri: ^3.0.8
   peerDependencies:
@@ -4524,7 +4475,7 @@ __metadata:
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: ca687f1088116ca335d2777808a7d22637450d019572923fe3c6be861c26b01eacaccd837c171f448555025a5335eea1a66717b306362f79475a73730b763afa
+  checksum: ae4f65f6a8745eaa3e9efa65e21e292d4bd1d8bdacb1a5cc2b6d5be72ce83044494bcb6148d9d4c578fb2bd757212478c5026312a5ce211a24ca6859e6ffa5db
   languageName: node
   linkType: hard
 
@@ -4551,18 +4502,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@vue/language-core@npm:3.3.14":
-  version: 3.3.14
-  resolution: "@vue/language-core@npm:3.3.14"
+"@vue/language-core@npm:3.4.4":
+  version: 3.4.4
+  resolution: "@vue/language-core@npm:3.4.4"
   dependencies:
-    "@volar/language-core": 2.4.30
+    "@volar/language-core": 2.4.35
     "@vue/compiler-dom": ^3.5.0
     "@vue/shared": ^3.5.0
     alien-signals: ^3.2.1
+    entities: ^7.0.1
     muggle-string: ^0.4.1
     path-browserify: ^1.0.1
     picomatch: ^4.0.4
-  checksum: 934cdec131f0282b536ddeb796b414e35a01bf7347164ed3e8ef6bf4c2b696eae9c660a19fcdf11df2d08299d1d8376ed7ff588fcf908aece698fe21e8888067
+  checksum: 7c657cd9ff7e118885602ab7d4c22e41c4093137a6eba9d4ea05bd0e0b20ef973aa6cfd2d4ec3e3b111ef90910fc89f751cd919c990fbb8f3732336ace521b7f
   languageName: node
   linkType: hard
 
@@ -6438,6 +6390,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"entities@npm:^7.0.1":
+  version: 7.0.1
+  resolution: "entities@npm:7.0.1"
+  checksum: 5ee49e52e64eafc63251585f74eae50f259ea2169dbbf5380843dcd97c79bfe430a58e7f34012ab67a8e258f6ef9f92d721d149ffc88c89039e155f1bcf48a53
+  languageName: node
+  linkType: hard
+
 "env-paths@npm:^2.2.0":
   version: 2.2.1
   resolution: "env-paths@npm:2.2.1"
@@ -8228,23 +8187,23 @@ __metadata:
   resolution: "kalliope@workspace:."
   dependencies:
     "@atlaskit/drag-and-drop-indicator": ^0.11.1
-    "@atlaskit/pragmatic-drag-and-drop": ^4.0.0
+    "@atlaskit/pragmatic-drag-and-drop": ^4.0.2
     "@excalidraw/excalidraw": ^0.18.1
-    "@lexical/clipboard": 0.53.0
-    "@lexical/code": 0.53.0
-    "@lexical/code-prism": ^0.53.0
-    "@lexical/code-shiki": ^0.53.0
-    "@lexical/file": 0.53.0
-    "@lexical/hashtag": 0.53.0
-    "@lexical/link": 0.53.0
-    "@lexical/list": 0.53.0
-    "@lexical/overflow": 0.53.0
-    "@lexical/plain-text": 0.53.0
-    "@lexical/react": 0.53.0
-    "@lexical/rich-text": 0.53.0
-    "@lexical/selection": 0.53.0
-    "@lexical/table": 0.53.0
-    "@lexical/utils": 0.53.0
+    "@lexical/clipboard": 0.54.0
+    "@lexical/code": 0.54.0
+    "@lexical/code-prism": ^0.54.0
+    "@lexical/code-shiki": ^0.54.0
+    "@lexical/file": 0.54.0
+    "@lexical/hashtag": 0.54.0
+    "@lexical/link": 0.54.0
+    "@lexical/list": 0.54.0
+    "@lexical/overflow": 0.54.0
+    "@lexical/plain-text": 0.54.0
+    "@lexical/react": 0.54.0
+    "@lexical/rich-text": 0.54.0
+    "@lexical/selection": 0.54.0
+    "@lexical/table": 0.54.0
+    "@lexical/utils": 0.54.0
     "@rollup/plugin-typescript": ^12.3.0
     "@storybook/addon-essentials": 8.6.14
     "@storybook/addon-interactions": 8.6.14
@@ -8271,7 +8230,7 @@ __metadata:
     eslint-plugin-storybook: 10.6.7
     fractional-indexing: ^4.0.0
     katex: ^0.19.1
-    lexical: 0.53.0
+    lexical: 0.54.0
     prettier: ^3.10.1
     react-color: ^2.19.3
     react-player: ^3.4.0
@@ -8282,10 +8241,10 @@ __metadata:
     tslib: ^2.9.1
     tslint: ^6.1.3
     typescript: ^6.0.3
-    vite: 8.3.8
-    vite-plugin-css-injected-by-js: ^5.0.2
+    vite: 8.4.6
+    vite-plugin-css-injected-by-js: ^5.0.3
     vite-plugin-static-copy: ^4.1.1
-    vue-tsc: ^3.3.14
+    vue-tsc: ^3.4.4
   languageName: unknown
   linkType: soft
 
@@ -8364,17 +8323,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lexical@npm:0.53.0":
-  version: 0.53.0
-  resolution: "lexical@npm:0.53.0"
+"lexical@npm:0.54.0":
+  version: 0.54.0
+  resolution: "lexical@npm:0.54.0"
   dependencies:
-    "@lexical/internal": 0.53.0
+    "@lexical/internal": 0.54.0
   peerDependencies:
     typescript: ">=5.2"
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: 5c3532ab6051c3819f598537ceb4abcc0e7b5be42832b1a07183a4b07dd944a7082e64a60f9e992540ac6ef3475442ffb20bed202ed020ea2ca237cbfc7da1f8
+  checksum: 4702e4a444ca2cf6756d264e655aaff960accfbd16703f04cfcd57d89fc9d8efe80583407e566258f86fe058d099997fb6f03b3b7dd332eaf936c8b43c80ac92
   languageName: node
   linkType: hard
 
@@ -9127,6 +9086,13 @@ __metadata:
   bin:
     nanoid: bin/nanoid.cjs
   checksum: e5061282c25412663f527abe382b3dc7165585f18b5edb7c6500a5f56d9570b1de8b26500c231ae5e28e299f20d3877f839268ed5c302f997b5627237a04dcf9
+  languageName: node
+  linkType: hard
+
+"napi-windows-process-start-time@npm:^0.1.0":
+  version: 0.1.0
+  resolution: "napi-windows-process-start-time@npm:0.1.0"
+  conditions: os=win32 & (cpu=x64 | cpu=arm64)
   languageName: node
   linkType: hard
 
@@ -10067,14 +10033,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"postcss@npm:^8.5.32":
-  version: 8.5.32
-  resolution: "postcss@npm:8.5.32"
+"postcss@npm:^8.5.35":
+  version: 8.5.35
+  resolution: "postcss@npm:8.5.35"
   dependencies:
     nanoid: ^3.3.20
     picocolors: ^1.1.1
-    source-map-js: ^1.2.2
-  checksum: b2d96a22dda6ab9cecf9df46950e2868ed7a1131b06a679af797f0914ccbaafd3a0e0bcc991cbe2faa09e4206ab4b92f67819fed7c0ac2f5242bbecac5805d1a
+    source-map-js: ^1.3.0
+  checksum: a0442e1f5546d9716b45fe4aaab71fdcb789442de539847bd2ffa32bc3fa62cf49c7c3d35be5a592eba4d7ca0aea8b0dca53cea22c32d9111befb762d15a282b
   languageName: node
   linkType: hard
 
@@ -10571,27 +10537,27 @@ __metadata:
   languageName: node
   linkType: hard
 
-"rolldown@npm:~1.2.18":
-  version: 1.2.19
-  resolution: "rolldown@npm:1.2.19"
+"rolldown@npm:~1.6.0":
+  version: 1.6.0
+  resolution: "rolldown@npm:1.6.0"
   dependencies:
-    "@oxc-project/types": =0.156.0
-    "@rolldown/binding-android-arm-eabi": 1.2.19
-    "@rolldown/binding-android-arm64": 1.2.19
-    "@rolldown/binding-darwin-arm64": 1.2.19
-    "@rolldown/binding-darwin-x64": 1.2.19
-    "@rolldown/binding-freebsd-x64": 1.2.19
-    "@rolldown/binding-linux-arm-gnueabihf": 1.2.19
-    "@rolldown/binding-linux-arm64-gnu": 1.2.19
-    "@rolldown/binding-linux-arm64-musl": 1.2.19
-    "@rolldown/binding-linux-ppc64-gnu": 1.2.19
-    "@rolldown/binding-linux-s390x-gnu": 1.2.19
-    "@rolldown/binding-linux-x64-gnu": 1.2.19
-    "@rolldown/binding-linux-x64-musl": 1.2.19
-    "@rolldown/binding-openharmony-arm64": 1.2.19
-    "@rolldown/binding-wasm32-wasi": 1.2.19
-    "@rolldown/binding-win32-arm64-msvc": 1.2.19
-    "@rolldown/binding-win32-x64-msvc": 1.2.19
+    "@oxc-project/types": =0.164.0
+    "@rolldown/binding-android-arm-eabi": 1.6.0
+    "@rolldown/binding-android-arm64": 1.6.0
+    "@rolldown/binding-darwin-arm64": 1.6.0
+    "@rolldown/binding-darwin-x64": 1.6.0
+    "@rolldown/binding-freebsd-x64": 1.6.0
+    "@rolldown/binding-linux-arm-gnueabihf": 1.6.0
+    "@rolldown/binding-linux-arm64-gnu": 1.6.0
+    "@rolldown/binding-linux-arm64-musl": 1.6.0
+    "@rolldown/binding-linux-ppc64-gnu": 1.6.0
+    "@rolldown/binding-linux-s390x-gnu": 1.6.0
+    "@rolldown/binding-linux-x64-gnu": 1.6.0
+    "@rolldown/binding-linux-x64-musl": 1.6.0
+    "@rolldown/binding-openharmony-arm64": 1.6.0
+    "@rolldown/binding-wasm32-wasi": 1.6.0
+    "@rolldown/binding-win32-arm64-msvc": 1.6.0
+    "@rolldown/binding-win32-x64-msvc": 1.6.0
     "@rolldown/pluginutils": ^1.0.0
   dependenciesMeta:
     "@rolldown/binding-android-arm-eabi":
@@ -10628,7 +10594,7 @@ __metadata:
       optional: true
   bin:
     rolldown: ./bin/cli.mjs
-  checksum: 10f35da8070e97aea87d940491c630f72a12e138713a61bb314007a62c46e8fbeecdf3648ae3bcd241ad193e3d3dd6930580e68ff440c3e5d62aa304dbe13d67
+  checksum: e03cddb8cf1c5a34115ee8c66f4b422e46788a2d9ffa5e8d3258e99c844ded62777abaf5e260e82e8ac4d37cf180c6e8596e1728711d11505a56dbd1125c3ce0
   languageName: node
   linkType: hard
 
@@ -10985,10 +10951,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"source-map-js@npm:^1.2.2":
-  version: 1.2.2
-  resolution: "source-map-js@npm:1.2.2"
-  checksum: d4f3adc1921e145fe84574b5852d7f5bf11e93d6c008a250ffe66a3e698331f066008cc3ba63e720dde07fe74871f1610d2e74532d33b27126e82e57c00df3bf
+"source-map-js@npm:^1.3.0":
+  version: 1.3.0
+  resolution: "source-map-js@npm:1.3.0"
+  checksum: a11469ba7e1492f257aa97f88409bfc0787cd43e2bdbdfe502de689859cdc39a234174b6dc5528dc140d07dbdd650463151bbd482a1287bd60cfc237087fd038
   languageName: node
   linkType: hard
 
@@ -11413,7 +11379,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tslib@npm:^2.4.0, tslib@npm:^2.9.1":
+"tslib@npm:^2.9.1":
   version: 2.9.1
   resolution: "tslib@npm:2.9.1"
   checksum: 40f590cef617a6ad220ac521a0dd8b8c48faf1494468c195c792dc212b293260b7606ffd505aa52328a07954304e5c2631eb8f884034db2286a98efd1aa1686f
@@ -11746,12 +11712,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vite-plugin-css-injected-by-js@npm:^5.0.2":
-  version: 5.0.2
-  resolution: "vite-plugin-css-injected-by-js@npm:5.0.2"
+"vite-plugin-css-injected-by-js@npm:^5.0.3":
+  version: 5.0.3
+  resolution: "vite-plugin-css-injected-by-js@npm:5.0.3"
   peerDependencies:
     vite: ">8.0.0-0"
-  checksum: e634af06861337933f56676e1f769a4c60836f28db25d0d10bba60ccd4e88e08cbd889fb571992b79e16e0064b14be258696fb1024a932a2fc1988f2f7ef52e7
+  checksum: 53066e553ecd8dc2ab86bdb736570766dbacfb03a93767f3953ba7e2c3e313fa61596d20e64e28e165cfea1ca142b2787ec269062256acabd167c6b03d1323de
   languageName: node
   linkType: hard
 
@@ -11769,19 +11735,20 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vite@npm:8.3.8":
-  version: 8.3.8
-  resolution: "vite@npm:8.3.8"
+"vite@npm:8.4.6":
+  version: 8.4.6
+  resolution: "vite@npm:8.4.6"
   dependencies:
     fsevents: ~2.3.3
     lightningcss: ^1.33.0
+    napi-windows-process-start-time: ^0.1.0
     picomatch: ^4.0.7
-    postcss: ^8.5.32
-    rolldown: ~1.2.18
+    postcss: ^8.5.35
+    rolldown: ~1.6.0
     tinyglobby: ^0.2.17
   peerDependencies:
     "@types/node": ^20.19.0 || >=22.12.0
-    "@vitejs/devtools": ^0.7.1 || ^0.8.0
+    "@vitejs/devtools": ^0.7.1 || ^0.8.0 || ^0.9.0
     esbuild: ^0.27.0 || ^0.28.0
     jiti: ">=1.21.0"
     less: ^4.0.0
@@ -11794,6 +11761,8 @@ __metadata:
     yaml: ^2.4.2
   dependenciesMeta:
     fsevents:
+      optional: true
+    napi-windows-process-start-time:
       optional: true
   peerDependenciesMeta:
     "@types/node":
@@ -11822,7 +11791,7 @@ __metadata:
       optional: true
   bin:
     vite: bin/vite.js
-  checksum: 6ab003a13a9118bb935a2cd1898d442544bdefc55a498e944b5fc99e862ed54965dfc9df950c9c7f966a7c5db20b07afbcc306fd1be439f7c1f3bdd21b0c9cbc
+  checksum: f970d2342f235aa4a4bc33aa2488bfcf5f4facf7d8136adda218609b7ce0dae30ea6d7d687b39e1b1b0f24bc59064a9f11749e95b768636e5a22f297ac9895dd
   languageName: node
   linkType: hard
 
@@ -11906,17 +11875,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vue-tsc@npm:^3.3.14":
-  version: 3.3.14
-  resolution: "vue-tsc@npm:3.3.14"
+"vue-tsc@npm:^3.4.4":
+  version: 3.4.4
+  resolution: "vue-tsc@npm:3.4.4"
   dependencies:
-    "@volar/typescript": 2.4.30
-    "@vue/language-core": 3.3.14
+    "@volar/typescript": 2.4.35
+    "@vue/language-core": 3.4.4
   peerDependencies:
     typescript: ">=5.0.0"
   bin:
     vue-tsc: ./bin/vue-tsc.js
-  checksum: f9541e08b9e03acf1334ba5b3e76f1699ae0b95831b4f8ee25fd682f0839916662aab3de310790fa54f41c3ab59e1f047ca1125bb778aea9a57335a362490ae2
+  checksum: 4471cdbdad42a21e52cdeccdf4ec23808d77b3fd9bfa102405ddfcfe42ec5ac4d3321349e41d29462e0cf0cf338b273d0636bd5a17919ebf58952606e2c07961
   languageName: node
   linkType: hard
 

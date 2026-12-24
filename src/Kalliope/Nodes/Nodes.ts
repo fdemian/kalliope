@@ -12,7 +12,7 @@ import { ListItemNode, ListNode } from '@lexical/list';
 import { HorizontalRuleNode } from '@lexical/react/LexicalHorizontalRuleNode';
 import { MarkNode } from '@lexical/mark';
 import { OverflowNode } from '@lexical/overflow';
-import { HeadingNode, QuoteNode } from '@lexical/rich-text';
+import {HeadingNode, QuoteContainerNode, QuoteNode} from '@lexical/rich-text';
 import { TableCellNode, TableNode, TableRowNode } from '@lexical/table';
 import { CodeHighlightNode, CodeNode } from '@lexical/code';
 import { EmojiNode } from './EmojiNode/EmojiNode';
@@ -48,6 +48,7 @@ const Nodes: Klass<LexicalNode>[] = [
   FigmaNode,
   InstagramNode,
   QuoteNode,
+  QuoteContainerNode,
   CodeHighlightNode,
   CodeNode,
   HorizontalRuleNode,
